@@ -1,1 +1,1 @@
-[Primal Glow: Digital Coaching](https://example.com)
+[Primal Glow: Digital Coaching](Digital-Coaching,-Primal-Glow)
