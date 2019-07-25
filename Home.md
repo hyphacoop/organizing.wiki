@@ -1,3 +1,1 @@
-## Table of Contents
-
-### Clients
+See sidebar for Project pages!
